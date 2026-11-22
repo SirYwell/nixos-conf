@@ -86,6 +86,9 @@ let
     };
 in
 {
+  nixpkgs.config.permittedInsecurePackages = [
+     "clion-2026.2.4.1" # not much we can do I guess??
+  ];
   environment.systemPackages = [
     # (jetbrainsIde "idea")
     pkgs.jetbrains.idea

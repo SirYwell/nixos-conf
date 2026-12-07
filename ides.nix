@@ -78,16 +78,18 @@ let
         wrapProgram "$out/bin/${ide}" \
           --set FONTCONFIG_FILE /etc/fonts/fonts.conf \
           --set FONTCONFIG_PATH /etc/fonts \
-          --prefix LD_LIBRARY_PATH : "${pkgs.lib.makeLibraryPath [
-            pkgs.fontconfig
-            pkgs.freetype
-          ]}"
+          --prefix LD_LIBRARY_PATH : "${
+            pkgs.lib.makeLibraryPath [
+              pkgs.fontconfig
+              pkgs.freetype
+            ]
+          }"
       '';
     };
 in
 {
   nixpkgs.config.permittedInsecurePackages = [
-     "clion-2026.2.4.1" # not much we can do I guess??
+    "clion-2026.2.4.1" # not much we can do I guess??
   ];
   environment.systemPackages = [
     # (jetbrainsIde "idea")

@@ -12,7 +12,6 @@
 
   environment.systemPackages = [
     pkgs.discord
-    pkgs.jdk25
     pkgs.direnv
     pkgs.thunderbird
 

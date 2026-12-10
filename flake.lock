@@ -88,6 +88,22 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
+    "nixpkgs-master": {
+      "locked": {
+        "lastModified": 1796662599,
+        "narHash": "sha256-a1NYNOzT5bMCPISs2hls2Tl8RwxL5EfbKaTwoEyiTl0=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d35960999b5473b7bfad036cdec92dbbb4ad90fe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "master",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-xr": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -178,6 +194,7 @@
         "nix-darwin": "nix-darwin",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
+        "nixpkgs-master": "nixpkgs-master",
         "nixpkgs-xr": "nixpkgs-xr"
       }
     },

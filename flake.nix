@@ -38,6 +38,7 @@
           ./desktop.nix
           ./gaming.nix
           ./vr.nix
+          ./beatsaber.nix
           nixpkgs-xr.nixosModules.nixpkgs-xr
           ./rtx2070super.nix
           ./dev.nix

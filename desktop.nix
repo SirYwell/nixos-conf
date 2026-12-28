@@ -16,6 +16,9 @@
     pkgs.thunderbird
 
     pkgs.prismlauncher
+
+    # utils
+    pkgs.qpwgraph
   ];
   programs.direnv.enable = true;
 

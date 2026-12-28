@@ -10,7 +10,10 @@ let
   theme = "agnoster";
 in
 {
-  environment.systemPackages = [ pkgs.fzf ] ++ lib.optional isDarwin pkgs.oh-my-zsh;
+  environment.systemPackages = [ 
+    pkgs.fzf
+    pkgs.mc
+  ] ++ lib.optional isDarwin pkgs.oh-my-zsh;
 
   programs.zsh = lib.mkMerge [
     {

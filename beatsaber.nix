@@ -62,7 +62,7 @@ in
     beatsaber-dll-override
     protontricks
     winetricks
-    wineWowPackages.stable
+    wineWow64Packages.stable
   ];
 
   hardware.steam-hardware.enable = true;
@@ -82,7 +82,7 @@ in
     BSManager handles downloading versions and installing mods interactively.
     The game and mod files are intentionally not downloaded by Nix.
 
-    For the manual Wine fallback, `wineWowPackages.stable` and `winetricks`
+    For the manual Wine fallback, `wineWow64Packages.stable` and `winetricks`
     are available. The guide's 32-bit prefix commands are:
 
       export WINEARCH=win32

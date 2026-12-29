@@ -93,9 +93,9 @@ in
   ];
   environment.systemPackages = [
     # (jetbrainsIde "idea")
-    pkgs.jetbrains.idea
+    pkgs.intellij-idea
     # (jetbrainsIde "clion")
-    pkgs.jetbrains.clion
+    pkgs.clion
     pkgs.zed-editor-fhs
     pkgs.jabref
 

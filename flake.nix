@@ -36,6 +36,7 @@
           ./shells.nix
           ./neovim.nix
           ./desktop.nix
+          ./uxplay.nix
           ./gaming.nix
           ./vr.nix
           ./beatsaber.nix
